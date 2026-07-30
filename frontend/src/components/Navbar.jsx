@@ -19,7 +19,7 @@ export default function Navbar({ examName, candidateName, duration = 60, onSubmi
         </div>
       </div>
       
-      <div className="block lg:hidden w-full">
+      <div className=" w-full">
          <button 
           onClick={onSubmit}
           className="w-full py-2 bg-exam-primary hover:bg-blue-700 text-white text-sm rounded font-bold transition-colors"
