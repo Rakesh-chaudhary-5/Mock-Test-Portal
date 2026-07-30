@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* In Tailwind v4, we define custom themes like this instead of tailwind.config.js */
+@theme {
+  --color-exam-bg: #071A2E;
+  --color-exam-sidebar: #0B2545;
+  --color-exam-card: #102A43;
+  --color-exam-primary: #2563EB;
+  --color-exam-secondary: #334155;
+  --color-exam-success: #22C55E;
+  --color-exam-danger: #EF4444;
+  --color-exam-warning: #F59E0B;
+  --color-exam-text: #FFFFFF;
+  --color-exam-muted: #CBD5E1;
+  --color-exam-border: #1E3A5F;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-exam-bg); 
+  color: var(--color-exam-text);
+}
