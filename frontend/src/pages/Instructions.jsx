@@ -20,10 +20,12 @@ export default function Instructions({ onNavigate, onSaveExam }) {
     const safeTopic = topicName.trim() || '[YOUR TOPIC]';
     const safeCount = Math.min(Math.max(parseInt(questionCount) || 1, 1), 50);
 
-    return `Act as an expert ${safeExam} exam paper setter with experience analyzing previous GPSC, GSSSB, and Gujarat Government recruitment exams.
+    return `Act as an expert Chief Examiner and Paper Setter for ${safeExam}  with deep experience analyzing previous GPSC, GSSSB,  ${safeExam}, and Gujarat Government recruitment exams.
 
 I have completed the following topic:
 Topic: ${safeTopic}
+
+Your task is to create a highly realistic, competitive-level mock test based ONLY on this specific topic.
 
 Create a REAL EXAM LEVEL mock test based ONLY on this topic.
 
