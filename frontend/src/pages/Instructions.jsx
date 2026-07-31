@@ -27,7 +27,6 @@ Topic: ${safeTopic}
 
 Your task is to create a highly realistic, competitive-level mock test based ONLY on this specific topic.
 
-Create a REAL EXAM LEVEL mock test based ONLY on this topic.
 
 Requirements:
 • Total Questions: ${safeCount}
